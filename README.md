@@ -33,6 +33,7 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -140,7 +141,7 @@ Figma
 <div class="search-3" ><input class="value" placeholder="Enter Your Age" type="number" /></div></div>
 </body>
 </html>
-
+```
 ## OUTPUT:
 <img width="1466" height="749" alt="WhatsApp Image 2026-12-15 at 8 35 49 AM" src="https://github.com/user-attachments/assets/49fea3e9-4d69-4be5-abb3-53493b062c95" />
 
